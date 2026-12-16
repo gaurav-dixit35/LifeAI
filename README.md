@@ -198,6 +198,6 @@ The Confidence Engine calculates reliability scores based on:
 MIT License - See LICENSE file for details
 
 ---
-
+Deployment 
 Built with <3 using Next.js and FastAPI
 Stay Tunned
